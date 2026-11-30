@@ -795,3 +795,885 @@ h1, h2, h3, h4 {
     }
 
 }
+
+/* ==================================
+   ANASTA CANDLES — NEW CATALOG
+================================== */
+
+.catalog-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 35px;
+    color: var(--dark, #393D36);
+}
+
+.catalog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    border-bottom: 1px solid #E8E4DA;
+    background: #F8F6F0;
+}
+
+.catalog-logo {
+    color: #393D36;
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.catalog-logo span {
+    font-family: 'Allura', cursive;
+    font-size: 25px;
+    letter-spacing: 0;
+}
+
+.catalog-header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.catalog-header nav a {
+    color: #393D36;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.catalog-header nav a:hover {
+    color: #899F89;
+}
+
+.catalog-intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 30px auto 65px;
+}
+
+.catalog-intro h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.catalog-intro > p:last-child {
+    color: #77736B;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.catalog-overline {
+    color: #899F89;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.catalog-categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 100px;
+}
+
+.category-link {
+    padding: 20px 12px;
+    border-top: 1px solid #B6A17D;
+    border-bottom: 1px solid #B6A17D;
+    color: #393D36;
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.category-link span {
+    display: block;
+    margin-bottom: 8px;
+    color: #899F89;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+}
+
+.category-link:hover {
+    background: #DFE7DC;
+}
+
+.catalog-section {
+    margin-bottom: 110px;
+    scroll-margin-top: 30px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 43px;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.section-heading > p:last-child {
+    color: #77736B;
+    font-size: 13px;
+}
+
+.category-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.category-gallery {
+    width: 100%;
+    overflow: hidden;
+    background: #DFE7DC;
+}
+
+.category-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.category-information h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 0;
+}
+
+.category-information > p {
+    color: #77736B;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.product-details {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #E8E4DA;
+}
+
+.product-details p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #77736B;
+}
+
+.product-details strong {
+    color: #393D36;
+}
+
+.available-scents {
+    margin-top: 30px;
+}
+
+.available-scents h4,
+.product-details h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.available-scents ul {
+    list-style: none;
+    padding: 0;
+}
+
+.available-scents li {
+    padding: 10px 0;
+    border-bottom: 1px solid #E8E4DA;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+}
+
+.new-collection {
+    padding: 65px 35px;
+    background: #F8F6F0;
+    scroll-margin-top: 30px;
+}
+
+.new-products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.new-product-card {
+    text-align: center;
+}
+
+.new-product-image {
+    overflow: hidden;
+    background: #DFE7DC;
+    margin-bottom: 25px;
+}
+
+.new-product-image img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.new-product-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.new-product-card > p:not(.catalog-overline) {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #77736B;
+}
+
+.product-price {
+    color: #899F89;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+
+.catalog-footer {
+    padding: 45px 20px;
+    text-align: center;
+    background: #F8F6F0;
+    border-top: 1px solid #E8E4DA;
+}
+
+.catalog-footer p {
+    color: #77736B;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .catalog-header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .catalog-header nav {
+        gap: 18px;
+    }
+
+    .catalog-header nav a {
+        font-size: 10px;
+    }
+
+    .catalog-page {
+        padding: 35px 18px;
+    }
+
+    .catalog-intro {
+        margin-bottom: 45px;
+    }
+
+    .catalog-intro h1 {
+        font-size: 48px;
+    }
+
+    .catalog-categories {
+        grid-template-columns: repeat(2, 1fr);
+        margin-bottom: 70px;
+    }
+
+    .category-link {
+        font-size: 17px;
+    }
+
+    .category-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .category-gallery img {
+        aspect-ratio: 5 / 4;
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+    .catalog-section {
+        margin-bottom: 75px;
+    }
+
+    .new-collection {
+        padding: 45px 18px;
+    }
+
+    .new-products {
+        gap: 15px;
+    }
+
+    .new-product-card h3 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 380px) {
+    .new-products {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   ANASTA CANDLES — CATALOG VERSION 2
+===================================== */
+
+.catalog-v2 {
+    background: #F8F6F0;
+    color: #393D36;
+}
+
+.v2-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    background: #F8F6F0;
+    border-bottom: 1px solid #E5E1D8;
+}
+
+.v2-logo {
+    color: #657D68;
+    font-family: 'Allura', cursive;
+    font-size: 34px;
+    text-decoration: none;
+}
+
+.v2-main-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.v2-main-nav a {
+    color: #77736B;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.v2-main-nav a:hover,
+.v2-main-nav a.active {
+    color: #657D68;
+}
+
+.v2-catalog {
+    width: 84%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.v2-intro {
+    text-align: center;
+    padding: 75px 15px 45px;
+}
+
+.v2-eyebrow {
+    color: #899F89;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.v2-intro h1 {
+    margin: 12px 0;
+    color: #657D68;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 54px;
+    font-weight: 400;
+}
+
+.v2-intro > p:last-child {
+    color: #77736B;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Четыре раздела */
+
+.v2-category-menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 15px 0 75px;
+}
+
+.v2-category-menu a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 65px;
+    padding: 12px;
+    border: 1px solid #DFE7DC;
+    color: #657D68;
+    background: #FDFCF8;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.v2-category-menu a:hover {
+    background: #DFE7DC;
+}
+
+/* Разделы каталога */
+
+.v2-category {
+    scroll-margin-top: 30px;
+    margin-bottom: 85px;
+    padding-bottom: 65px;
+    border-bottom: 1px solid #DFE7DC;
+}
+
+.v2-category-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.v2-category-heading h2 {
+    margin: 8px 0;
+    color: #657D68;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+/* Фотографии в один ряд */
+
+.v2-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.v2-gallery img {
+    display: block;
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    background: #DFE7DC;
+}
+
+/* Описание */
+
+.v2-description {
+    padding: 30px 35px;
+    margin-bottom: 25px;
+    background: #FDFCF8;
+    border: 1px solid #E9E6DE;
+}
+
+.v2-description h3,
+.v2-scents h3 {
+    margin: 0 0 18px;
+    color: #657D68;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.v2-description p {
+    margin: 0 0 12px;
+    color: #77736B;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.v2-description p:last-child {
+    margin-bottom: 0;
+}
+
+/* Вертикальный список ароматов */
+
+.v2-scents {
+    padding: 28px 35px;
+    background: #DFE7DC;
+}
+
+.v2-scents h3 {
+    margin-bottom: 15px;
+}
+
+.v2-scents ul {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin: 0;
+    padding-left: 20px;
+    color: #555F53;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.v2-footer {
+    padding: 35px 15px;
+    background: #657D68;
+    color: #FDFCF8;
+    text-align: center;
+}
+
+.v2-footer p {
+    margin: 0 0 7px;
+    font-family: 'Allura', cursive;
+    font-size: 30px;
+}
+
+.v2-footer span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Версия для телефонов */
+
+@media (max-width: 700px) {
+    .v2-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .v2-main-nav {
+        gap: 20px;
+    }
+
+    .v2-catalog {
+        width: 90%;
+    }
+
+    .v2-intro {
+        padding: 50px 5px 30px;
+    }
+
+    .v2-intro h1 {
+        font-size: 43px;
+    }
+
+    .v2-category-menu {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+        margin-bottom: 55px;
+    }
+
+    .v2-category-menu a {
+        min-height: 58px;
+        font-size: 11px;
+    }
+
+    .v2-category-heading h2 {
+        font-size: 31px;
+    }
+
+    .v2-gallery {
+        display: flex;
+        overflow-x: auto;
+        gap: 12px;
+        padding-bottom: 10px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .v2-gallery img {
+        flex: 0 0 78%;
+        height: 270px;
+        scroll-snap-align: start;
+    }
+
+    .v2-description,
+    .v2-scents {
+        padding: 23px 20px;
+    }
+
+    .v2-description h3,
+    .v2-scents h3 {
+        font-size: 24px;
+    }
+
+    .v2-description p,
+    .v2-scents ul {
+        font-size: 12px;
+    }
+
+    .v2-category {
+        margin-bottom: 60px;
+        padding-bottom: 45px;
+    }
+}
+
+/* =====================================
+   ANASTA CANDLES — CATALOG VERSION 2
+===================================== */
+
+.catalog-v2 {
+    background: #F8F6F0;
+    color: #393D36;
+}
+
+.v2-catalog {
+    width: 84%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.v2-intro {
+    text-align: center;
+    padding: 75px 15px 45px;
+}
+
+.v2-eyebrow {
+    color: #899F89;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.v2-intro h1 {
+    margin: 12px 0;
+    color: #657D68;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 54px;
+    font-weight: 400;
+}
+
+.v2-intro > p:last-child {
+    color: #77736B;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* НАВИГАЦИЯ ПО РАЗДЕЛАМ */
+
+.v2-category-menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 15px 0 75px;
+}
+
+.v2-category-menu a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 65px;
+    padding: 12px;
+    border: 1px solid #DFE7DC;
+    color: #657D68;
+    background: #FDFCF8;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.v2-category-menu a:hover {
+    background: #DFE7DC;
+}
+
+/* РАЗДЕЛЫ КАТАЛОГА */
+
+.v2-category {
+    scroll-margin-top: 30px;
+    margin-bottom: 85px;
+    padding-bottom: 65px;
+    border-bottom: 1px solid #DFE7DC;
+}
+
+.v2-category-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.v2-category-heading h2 {
+    margin: 8px 0;
+    color: #657D68;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+/* ФОТОГРАФИИ */
+
+.v2-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.v2-gallery img {
+    display: block;
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    background: #DFE7DC;
+}
+
+/* ОПИСАНИЕ */
+
+.v2-description {
+    padding: 30px 35px;
+    margin-bottom: 25px;
+    background: #FDFCF8;
+    border: 1px solid #E9E6DE;
+}
+
+.v2-description h3,
+.v2-scents h3 {
+    margin: 0 0 18px;
+    color: #657D68;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.v2-description p {
+    margin: 0 0 12px;
+    color: #77736B;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.v2-description p:last-child {
+    margin-bottom: 0;
+}
+
+/* СПИСОК АРОМАТОВ */
+
+.v2-scents {
+    padding: 28px 35px;
+    background: #DFE7DC;
+}
+
+.v2-scents h3 {
+    margin-bottom: 15px;
+}
+
+.v2-scents ul {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin: 0;
+    padding-left: 20px;
+    color: #555F53;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ПОДВАЛ */
+
+.v2-footer {
+    padding: 35px 15px;
+    background: #657D68;
+    color: #FDFCF8;
+    text-align: center;
+}
+
+.v2-footer p {
+    margin: 0 0 7px;
+    font-family: 'Allura', cursive;
+    font-size: 30px;
+}
+
+.v2-footer span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
+@media (max-width: 700px) {
+    .v2-catalog {
+        width: 90%;
+    }
+
+    .v2-intro {
+        padding: 50px 5px 30px;
+    }
+
+    .v2-intro h1 {
+        font-size: 43px;
+    }
+
+    .v2-category-menu {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+        margin-bottom: 55px;
+    }
+
+    .v2-category-menu a {
+        min-height: 58px;
+        font-size: 11px;
+    }
+
+    .v2-category-heading h2 {
+        font-size: 31px;
+    }
+
+    .v2-gallery {
+        display: flex;
+        overflow-x: auto;
+        gap: 12px;
+        padding-bottom: 10px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .v2-gallery img {
+        flex: 0 0 78%;
+        height: 270px;
+        scroll-snap-align: start;
+    }
+
+    .v2-description,
+    .v2-scents {
+        padding: 23px 20px;
+    }
+
+    .v2-description h3,
+    .v2-scents h3 {
+        font-size: 24px;
+    }
+
+    .v2-description p,
+    .v2-scents ul {
+        font-size: 12px;
+    }
+
+    .v2-category {
+        margin-bottom: 60px;
+        padding-bottom: 45px;
+    }
+}
