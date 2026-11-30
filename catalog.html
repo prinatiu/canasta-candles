@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,165 +8,223 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="catalog-v2">
 
-    <header class="header">
-        <div class="container">
+<!-- ШАПКА САЙТА -->
 
-            <a href="index.html" class="logo">
-                ANASTA candles
-            </a>
+<header class="header">
+    <div class="container header-inner">
 
-            <nav class="navigation">
-                <a href="index.html">Главная</a>
-                <a href="catalog.html">Каталог</a>
-                <a href="delivery.html">Доставка</a>
-            </nav>
+        <a href="index.html" class="logo">
+            ANASTA <span>candles</span>
+        </a>
 
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="delivery.html">Доставка</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<main class="v2-catalog">
+
+    <!-- ВСТУПЛЕНИЕ -->
+
+    <section class="v2-intro">
+        <p class="v2-eyebrow">ANASTA CANDLES</p>
+        <h1>Каталог</h1>
+        <p>Выберите раздел, чтобы познакомиться с нашими свечами и ароматами.</p>
+    </section>
+
+
+    <!-- НАВИГАЦИЯ ПО РАЗДЕЛАМ -->
+
+    <nav class="v2-category-menu">
+        <a href="#frogs">Свечи-лягушки</a>
+        <a href="#metal">Свечи в железе</a>
+        <a href="#glass">Свечи в стекле</a>
+        <a href="#new-collection">Новая коллекция</a>
+    </nav>
+
+
+    <!-- СВЕЧИ-ЛЯГУШКИ -->
+
+    <section class="v2-category" id="frogs">
+
+        <div class="v2-category-heading">
+            <h2>Свечи-лягушки</h2>
         </div>
-    </header>
 
-    <main>
+        <div class="v2-gallery">
+            <img src="images/frog-1.jpg" alt="Свеча-лягушка">
+            <img src="images/frog-2.jpg" alt="Свеча-лягушка">
+            <img src="images/frog-3.jpg" alt="Свеча-лягушка">
+        </div>
 
-        <section class="catalog-intro">
-            <div class="container">
-                <p class="section-label">ANASTA COLLECTION</p>
-                <h1>Коллекция ароматов</h1>
-                <p>
-                    Найдите аромат, который станет частью
-                    вашего пространства.
-                </p>
-            </div>
-        </section>
+        <div class="v2-description">
+            <h3>Описание</h3>
 
-        <section class="catalog">
-            <div class="container">
-
-                <div class="catalog-heading">
-                    <h2>Наши ароматы</h2>
-                    <p>Коллекция ANASTA candles</p>
-                </div>
-
-                <div class="product-grid">
-
-                    <article class="product-card">
-                        <div class="product-image">
-                            <span>ФОТО ТОВАРА</span>
-                        </div>
-                        <h3>Ivory Iris</h3>
-                        <p>Ароматическая свеча</p>
-                        <p class="product-price">Цена уточняется</p>
-                    </article>
-
-                    <article class="product-card">
-                        <div class="product-image">
-                            <span>ФОТО ТОВАРА</span>
-                        </div>
-                        <h3>Oak & Amber</h3>
-                        <p>Ароматическая свеча</p>
-                        <p class="product-price">Цена уточняется</p>
-                    </article>
-
-                    <article class="product-card">
-                        <div class="product-image">
-                            <span>ФОТО ТОВАРА</span>
-                        </div>
-                        <h3>Sol Santal</h3>
-                        <p>Ароматическая свеча</p>
-                        <p class="product-price">Цена уточняется</p>
-                    </article>
-
-                    <article class="product-card">
-                        <div class="product-image">
-                            <span>ФОТО ТОВАРА</span>
-                        </div>
-                        <h3>Cashmere</h3>
-                        <p>Ароматическая свеча</p>
-                        <p class="product-price">Цена уточняется</p>
-                    </article>
-
-                    <article class="product-card">
-                        <div class="product-image">
-                            <span>ФОТО ТОВАРА</span>
-                        </div>
-                        <h3>Desert Silk</h3>
-                        <p>Ароматическая свеча</p>
-                        <p class="product-price">Цена уточняется</p>
-                    </article>
-
-                    <article class="product-card">
-                        <div class="product-image">
-                            <span>ФОТО ТОВАРА</span>
-                        </div>
-                        <h3>Noir Amber</h3>
-                        <p>Ароматическая свеча</p>
-                        <p class="product-price">Цена уточняется</p>
-                    </article>
-
-                    <article class="product-card">
-    <div class="product-image">
-        <img src="images/banana-bread.JPG" alt="Бананово-ореховый хлеб">
-    </div>
-    <h3>Бананово-ореховый хлеб</h3>
-    <p>Аромат свежеиспечённого бананового хлеба с ореховыми нотами. Тёплый, уютный аромат для домашней атмосферы.</p>
-    <p class="product-price">Цена уточняется</p>
-    <p>Коллекция solyanka · 80 мл · 12 часов горения</p>
-</article>
-
-<article class="product-card">
-    <div class="product-image">
-        <img src="images/honey-melon.JPG" alt="Медовая дыня">
-    </div>
-    <h3>Медовая дыня</h3>
-    <p>Нежный, сладкий и сочный аромат спелой медовой дыни.</p>
-    <p class="product-price">Цена уточняется</p>
-    <p>Коллекция solyanka · 80 мл · 12 часов горения</p>
-</article>
-
-<article class="product-card">
-    <div class="product-image">
-        <img src="images/moonflower.JPG" alt="Нектар лунного цветка">
-    </div>
-    <h3>Нектар лунного цветка</h3>
-    <p>Изысканный аромат для создания особенной атмосферы уюта и спокойствия.</p>
-    <p class="product-price">Цена уточняется</p>
-    <p>Коллекция solyanka · 80 мл · 12 часов горения</p>
-</article>
-
-<article class="product-card">
-    <div class="product-image">
-        <img src="images/mint-eucalyptus.JPG" alt="Перечная мята и эвкалипт">
-    </div>
-    <h3>Перечная мята и эвкалипт</h3>
-    <p>Освежающий аромат мяты и эвкалипта с прохладными травяными нотами.</p>
-    <p class="product-price">Цена уточняется</p>
-    <p>Коллекция solyanka · 80 мл · 12 часов горения</p>
-</article>
-
-
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <a href="index.html" class="logo">ANASTA candles</a>
-            <p>Свечи и ароматы для вашего пространства.</p>
-
-            <nav class="footer-navigation">
-                <a href="index.html">Главная</a>
-                <a href="catalog.html">Каталог</a>
-                <a href="delivery.html">Доставка</a>
-            </nav>
-
-            <p class="copyright">
-                © 2026 ANASTA candles
+            <p>
+                Здесь будет описание свечей в фигурных ёмкостях
+                в форме лягушек.
             </p>
         </div>
-    </footer>
+
+        <div class="v2-scents">
+            <h3>Ароматы в наличии</h3>
+
+            <ul>
+                <li>Добавить название аромата</li>
+                <li>Добавить название аромата</li>
+                <li>Добавить название аромата</li>
+            </ul>
+        </div>
+
+    </section>
+
+
+    <!-- СВЕЧИ В ЖЕЛЕЗЕ -->
+
+    <section class="v2-category" id="metal">
+
+        <div class="v2-category-heading">
+            <h2>Свечи в железе</h2>
+        </div>
+
+        <div class="v2-gallery">
+            <img src="images/metal-1.jpg" alt="Свеча в металлической ёмкости">
+            <img src="images/metal-2.jpg" alt="Свеча в металлической ёмкости">
+            <img src="images/metal-3.jpg" alt="Свеча в металлической ёмкости">
+        </div>
+
+        <div class="v2-description">
+            <h3>Описание</h3>
+
+            <p>
+                Объём свечи — 80 мл.
+                Время горения — около 12 часов.
+            </p>
+
+            <p>
+                В составе — натуральный соево-кокосовый воск,
+                произведённый в Великобритании.
+                Ароматические масла изготовлены в США.
+            </p>
+
+            <p>
+                В комплект входят свеча, инструкция и открытка.
+            </p>
+        </div>
+
+        <div class="v2-scents">
+            <h3>Ароматы в наличии</h3>
+
+            <ul>
+                <li>Banana Nut Bread</li>
+                <li>Honeydew Melon</li>
+                <li>Peppermint &amp; Eucalyptus</li>
+                <li>Moonflower Nectar</li>
+            </ul>
+        </div>
+
+    </section>
+
+
+    <!-- СВЕЧИ В СТЕКЛЕ -->
+
+    <section class="v2-category" id="glass">
+
+        <div class="v2-category-heading">
+            <h2>Свечи в стекле</h2>
+        </div>
+
+        <div class="v2-gallery">
+            <img src="images/glass-1.jpg" alt="Свеча в стеклянной ёмкости">
+            <img src="images/glass-2.jpg" alt="Свеча в стеклянной ёмкости">
+            <img src="images/glass-3.jpg" alt="Свеча в стеклянной ёмкости">
+        </div>
+
+        <div class="v2-description">
+            <h3>Описание</h3>
+
+            <p>
+                Объём свечи — 250 мл.
+                Время горения — около 40–45 часов.
+            </p>
+
+            <p>
+                В составе — натуральный соево-кокосовый воск,
+                произведённый в Великобритании.
+                Ароматические масла изготовлены в США.
+            </p>
+
+            <p>
+                В комплект входят свеча, инструкция,
+                открытка и коробка.
+            </p>
+        </div>
+
+        <div class="v2-scents">
+            <h3>Ароматы в наличии</h3>
+
+            <ul>
+                <li>Banana Nut Bread</li>
+            </ul>
+        </div>
+
+    </section>
+
+
+    <!-- НОВАЯ КОЛЛЕКЦИЯ -->
+
+    <section class="v2-category" id="new-collection">
+
+        <div class="v2-category-heading">
+            <h2>Новая коллекция</h2>
+        </div>
+
+        <div class="v2-gallery">
+            <img src="images/new-100.jpg" alt="Свеча новой коллекции 100 мл">
+            <img src="images/new-250.jpg" alt="Свеча новой коллекции 250 мл">
+        </div>
+
+        <div class="v2-description">
+            <h3>Описание</h3>
+
+            <p>
+                В новой коллекции представлены свечи
+                объёмом 100 мл и 250 мл.
+            </p>
+
+            <p>
+                Дополнительная информация о коллекции
+                будет добавлена отдельно.
+            </p>
+        </div>
+
+        <div class="v2-scents">
+            <h3>Ароматы в наличии</h3>
+
+            <ul>
+                <li>Добавить название аромата</li>
+                <li>Добавить название аромата</li>
+            </ul>
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ПОДВАЛ -->
+
+<footer class="v2-footer">
+    <p>ANASTA candles</p>
+    <span>Создано с теплом и заботой</span>
+</footer>
 
 </body>
 </html>
